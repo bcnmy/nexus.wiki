@@ -4,6 +4,7 @@
 
 Our **Smart Account architecture** is designed to maximize flexibility and efficiency, fully embracing the [ERC-7579 standard](https://eips.ethereum.org/EIPS/eip-7579). This standard supports the development of **interoperable** and **customizable** smart contract accounts. These accounts can easily integrate various external modules to enhance their capabilities.
 
+
 This modular approach is a key component of the broader shift towards **Account Abstraction** as specified in [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337). It transforms user accounts to operate more like smart contracts, which can execute complex, programmable actions seamlessly.
 
 ### Account Abstraction and Modular Design
@@ -23,6 +24,8 @@ Our approach tackles these challenges by:
 ## **Project Structure**
 
 Our project is organized into directories that group related functionalities, enhancing maintainability and scalability.
+
+![Modular Smart Account - Diagram](https://github.com/bcnmy/erc7579-modular-smart-account/assets/22845388/f5d2c1f7-3a25-4d9d-bec3-fc18e536e2f4)
 
 ### **Root Contracts**
 
