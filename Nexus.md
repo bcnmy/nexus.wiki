@@ -4,6 +4,8 @@
 
 Our **Smart Account architecture** is designed to maximize flexibility and efficiency, fully embracing the [ERC-7579 standard](https://eips.ethereum.org/EIPS/eip-7579). This standard supports the development of **interoperable** and **customizable** smart contract accounts. These accounts can easily integrate various external modules to enhance their capabilities.
 
+![Nexus-logo](https://github.com/bcnmy/nexus/assets/22845388/fd6c8018-7c35-4c88-8dc1-1df4a0d067f5)
+
 
 This modular approach is a key component of the broader shift towards **Account Abstraction** as specified in [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337). It transforms user accounts to operate more like smart contracts, which can execute complex, programmable actions seamlessly.
 
