@@ -27,7 +27,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 
 **BiconomyMetaFactory** manages the deployment of Nexus accounts using approved factories. It ensures only whitelisted factories can be used, preventing unauthorized deployments and enhancing security.
 
-![BiconomyMetaFactory](images/BiconomyMetaFactory.jpeg)
+<img src="images/BiconomyMetaFactory.jpeg" alt="BiconomyMetaFactory" width="50%">
 
 ### Purpose:
 - **Factory Whitelisting**: Ensures that only authorized factories can deploy accounts.
@@ -53,7 +53,7 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 
 **ModuleWhitelistFactory** ensures that only whitelisted modules are used during the Nexus account creation. This factory provides an additional layer of security by validating the modules before deployment.
 
-![BiconomyModuleWhitelistFactory](images/ModuleWhitelistFactory.jpeg)
+<img src="images/BiconomyModuleWhitelistFactory.png" alt="ModuleWhitelistFactory" width="50%">
 
 ### Purpose:
 - **Module Validation**: Ensures only approved modules are integrated into the accounts.
@@ -81,7 +81,7 @@ Always verify the integrity and security of modules before adding them to the wh
 
 **K1ValidatorFactory** is designed for creating Nexus accounts with K1 validators, ensuring that each account is associated with a validated owner and follows secure initialization procedures.
 
-![BiconomyK1ValidatorFactory](images/K1ValidatorFactory.jpeg)
+<img src="images/BiconomyK1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
 
 ### Purpose:
 - **Validator Integration**: Incorporates K1 validators into the account initialization process.
@@ -108,7 +108,8 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 
 **NexusAccountFactory** handles the general creation of Nexus smart accounts using a deterministic deployment pattern, ensuring consistency and predictability.
 
-![NexusAccountFactory Flow](images/NexusAccountFactory.jpeg)
+<img src="images/NexusAccountFactory.jpeg" alt="NexusAccountFactory" width="50%">
+
 
 ### Purpose:
 - **Deterministic Deployment**: Uses a unique salt and initialization data for predictable account creation.
