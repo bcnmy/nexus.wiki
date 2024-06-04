@@ -27,6 +27,8 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 
 **BiconomyMetaFactory** manages the deployment of Nexus accounts using approved factories. It ensures only whitelisted factories can be used, preventing unauthorized deployments and enhancing security.
 
+![BiconomyMetaFactory](images/BiconomyMetaFactory.jpeg)
+
 ### Purpose:
 - **Factory Whitelisting**: Ensures that only authorized factories can deploy accounts.
 - **Secure Deployment**: Verifies the success of the deployment call and returns the created account address.
@@ -39,7 +41,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 5. Deploy Account if Call Successful
 6. Return Created Account Address
 
-![BiconomyMetaFactory Flow](BiconomyMetaFactory-Flow.png)
+![BiconomyMetaFactory Flow](images/BiconomyMetaFactory-Flow.png)
 
 :::tip Security Recommendation
 Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
@@ -50,6 +52,8 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 ## ModuleWhitelistFactory
 
 **ModuleWhitelistFactory** ensures that only whitelisted modules are used during the Nexus account creation. This factory provides an additional layer of security by validating the modules before deployment.
+
+![BiconomyModuleWhitelistFactory](images/ModuleWhitelistFactory.jpeg)
 
 ### Purpose:
 - **Module Validation**: Ensures only approved modules are integrated into the accounts.
@@ -65,7 +69,7 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 7. Emit Account Created Event
 8. Return Created Account Address
 
-![ModuleWhitelistFactory Flow](ModulewhitelistFactory.png)
+![ModuleWhitelistFactory Flow](images/ModulewhitelistFactory.png)
 
 :::warning Security Consideration
 Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
@@ -76,6 +80,8 @@ Always verify the integrity and security of modules before adding them to the wh
 ## K1ValidatorFactory
 
 **K1ValidatorFactory** is designed for creating Nexus accounts with K1 validators, ensuring that each account is associated with a validated owner and follows secure initialization procedures.
+
+![BiconomyK1ValidatorFactory](images/K1ValidatorFactory.jpeg)
 
 ### Purpose:
 - **Validator Integration**: Incorporates K1 validators into the account initialization process.
@@ -90,7 +96,7 @@ Always verify the integrity and security of modules before adding them to the wh
 6. Emit Account Created Event
 7. Return Created Account Address
 
-![K1ValidatorFactory Flow](K1ValidatorFactory-flow.png)
+![K1ValidatorFactory Flow](images/K1ValidatorFactory-flow.png)
 
 :::info Implementation Tip
 Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
@@ -101,6 +107,8 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 ## NexusAccountFactory
 
 **NexusAccountFactory** handles the general creation of Nexus smart accounts using a deterministic deployment pattern, ensuring consistency and predictability.
+
+![NexusAccountFactory Flow](images/NexusAccountFactory.jpeg)
 
 ### Purpose:
 - **Deterministic Deployment**: Uses a unique salt and initialization data for predictable account creation.
@@ -115,7 +123,7 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 6. Emit Account Created Event
 7. Return Created Account Address
 
-![NexusAccountFactory Flow](NexusAccountFactory.png)
+![NexusAccountFactory Flow](images/NexusAccountFactory.png)
 
 :::tip Best Practice
 Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
