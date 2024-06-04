@@ -47,7 +47,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
   <img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
 </p>
 
-> [!TIP] **Security Recommendation**
+> [!TIP]
 > Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
 
 <a name='WhitelistFactory'/>
@@ -78,7 +78,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
   <img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
 </p>
 
-> [!WARNING] **Security Consideration**
+> [!WARNING]
 > Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
 
 <a name='ValidatorFactory'/>
@@ -108,7 +108,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
   <img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
 </p>
 
-> [!INFO] **Implementation Tip**
+> [!INFO]
 > Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
 
 <a name='AccountFactory'/>
@@ -138,9 +138,5 @@ Factories in the Nexus framework are specialized contracts that manage the creat
   <img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
 </p>
 
-> [!TIP] **Best Practice**
+> [!TIP]
 > Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
-
-> **Warning**
-> 
-> This is an information admonition.
