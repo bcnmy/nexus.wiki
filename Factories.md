@@ -53,7 +53,7 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 
 **ModuleWhitelistFactory** ensures that only whitelisted modules are used during the Nexus account creation. This factory provides an additional layer of security by validating the modules before deployment.
 
-<img src="images/BiconomyModuleWhitelistFactory.png" alt="ModuleWhitelistFactory" width="50%">
+<img src="images/BiconomyModuleWhitelistFactory.jpeg" alt="ModuleWhitelistFactory" width="50%">
 
 ### Purpose:
 - **Module Validation**: Ensures only approved modules are integrated into the accounts.
@@ -81,7 +81,7 @@ Always verify the integrity and security of modules before adding them to the wh
 
 **K1ValidatorFactory** is designed for creating Nexus accounts with K1 validators, ensuring that each account is associated with a validated owner and follows secure initialization procedures.
 
-<img src="images/BiconomyK1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
+<img src="images/K1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
 
 ### Purpose:
 - **Validator Integration**: Incorporates K1 validators into the account initialization process.
