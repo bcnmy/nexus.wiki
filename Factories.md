@@ -27,7 +27,9 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 
 **BiconomyMetaFactory** manages the deployment of Nexus accounts using approved factories. It ensures only whitelisted factories can be used, preventing unauthorized deployments and enhancing security.
 
-<img src="images/BiconomyMetaFactory.jpeg" alt="BiconomyMetaFactory" width="50%">
+<p align="center">
+  <img src="images/BiconomyMetaFactory.jpeg" alt="BiconomyMetaFactory" width="50%">
+</p>
 
 ### Purpose:
 - **Factory Whitelisting**: Ensures that only authorized factories can deploy accounts.
@@ -41,7 +43,9 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 5. Deploy Account if Call Successful
 6. Return Created Account Address
 
-<img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
+<p align="center">
+  <img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
+</p>
 
 :::tip Security Recommendation
 Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
@@ -53,7 +57,9 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 
 **ModuleWhitelistFactory** ensures that only whitelisted modules are used during the Nexus account creation. This factory provides an additional layer of security by validating the modules before deployment.
 
-<img src="images/BiconomyModuleWhitelistFactory.jpeg" alt="ModuleWhitelistFactory" width="50%">
+<p align="center">
+  <img src="images/BiconomyModuleWhitelistFactory.jpeg" alt="ModuleWhitelistFactory" width="50%">
+</p>
 
 ### Purpose:
 - **Module Validation**: Ensures only approved modules are integrated into the accounts.
@@ -69,7 +75,9 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 7. Emit Account Created Event
 8. Return Created Account Address
 
-<img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
+<p align="center">
+  <img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
+</p>
 
 :::warning Security Consideration
 Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
@@ -81,7 +89,9 @@ Always verify the integrity and security of modules before adding them to the wh
 
 **K1ValidatorFactory** is designed for creating Nexus accounts with K1 validators, ensuring that each account is associated with a validated owner and follows secure initialization procedures.
 
-<img src="images/K1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
+<p align="center">
+  <img src="images/K1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
+</p>
 
 ### Purpose:
 - **Validator Integration**: Incorporates K1 validators into the account initialization process.
@@ -96,7 +106,9 @@ Always verify the integrity and security of modules before adding them to the wh
 6. Emit Account Created Event
 7. Return Created Account Address
 
-<img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
+<p align="center">
+  <img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
+</p>
 
 :::info Implementation Tip
 Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
@@ -108,8 +120,9 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 
 **NexusAccountFactory** handles the general creation of Nexus smart accounts using a deterministic deployment pattern, ensuring consistency and predictability.
 
-<img src="images/NexusAccountFactory.jpeg" alt="NexusAccountFactory" width="50%">
-
+<p align="center">
+  <img src="images/NexusAccountFactory.jpeg" alt="NexusAccountFactory" width="50%">
+</p>
 
 ### Purpose:
 - **Deterministic Deployment**: Uses a unique salt and initialization data for predictable account creation.
@@ -124,7 +137,9 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 6. Emit Account Created Event
 7. Return Created Account Address
 
-<img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
+<p align="center">
+  <img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
+</p>
 
 :::tip Best Practice
 Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
