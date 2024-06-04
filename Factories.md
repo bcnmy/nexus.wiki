@@ -41,7 +41,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 5. Deploy Account if Call Successful
 6. Return Created Account Address
 
-![BiconomyMetaFactory Flow](images/BiconomyMetaFactory-Flow.png)
+<img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
 
 :::tip Security Recommendation
 Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
@@ -69,7 +69,7 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
 7. Emit Account Created Event
 8. Return Created Account Address
 
-![ModuleWhitelistFactory Flow](images/ModulewhitelistFactory.png)
+<img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
 
 :::warning Security Consideration
 Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
@@ -96,7 +96,7 @@ Always verify the integrity and security of modules before adding them to the wh
 6. Emit Account Created Event
 7. Return Created Account Address
 
-![K1ValidatorFactory Flow](images/K1ValidatorFactory-flow.png)
+<img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
 
 :::info Implementation Tip
 Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
@@ -123,10 +123,8 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
 6. Emit Account Created Event
 7. Return Created Account Address
 
-![NexusAccountFactory Flow](images/NexusAccountFactory.png)
+<img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
 
 :::tip Best Practice
 Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
 :::
-
-This structured approach to managing smart account creation through specialized factories enhances the robustness, security, and modularity of the Nexus framework, providing developers and users with reliable and flexible account management solutions.
