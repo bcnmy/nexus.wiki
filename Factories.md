@@ -141,6 +141,6 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 > [!TIP] **Best Practice**
 > Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
 
-> **Note**
+> **Warning**
 > 
 > This is an information admonition.
