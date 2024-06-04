@@ -4,11 +4,11 @@ Factories in the Nexus framework are responsible for creating and managing smart
 
 ## Contents
 
-1. <a href="#FactoryOverview">Factory Overview</a>
-2. <a href="#MetaFactory">BiconomyMetaFactory</a>
-3. <a href="#WhitelistFactory">ModuleWhitelistFactory</a>
-4. <a href="#ValidatorFactory">K1ValidatorFactory</a>
-5. <a href="#AccountFactory">NexusAccountFactory</a>
+1. [Factory Overview](#FactoryOverview)
+2. [BiconomyMetaFactory](#MetaFactory)
+3. [ModuleWhitelistFactory](#WhitelistFactory)
+4. [K1ValidatorFactory](#ValidatorFactory)
+5. [NexusAccountFactory](#AccountFactory)
 
 <a name='FactoryOverview'/>
 
@@ -47,9 +47,8 @@ Factories in the Nexus framework are specialized contracts that manage the creat
   <img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
 </p>
 
-:::tip Security Recommendation
-Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
-:::
+> [!TIP] **Security Recommendation**
+> Ensure the factory whitelist is regularly updated to include only trusted factories. This prevents unauthorized access and potential security breaches.
 
 <a name='WhitelistFactory'/>
 
@@ -79,9 +78,8 @@ Ensure the factory whitelist is regularly updated to include only trusted factor
   <img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
 </p>
 
-:::warning Security Consideration
-Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
-:::
+> [!WARNING] **Security Consideration**
+> Always verify the integrity and security of modules before adding them to the whitelist. Regularly review and update the whitelist to ensure only secure modules are used.
 
 <a name='ValidatorFactory'/>
 
@@ -110,9 +108,8 @@ Always verify the integrity and security of modules before adding them to the wh
   <img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
 </p>
 
-:::info Implementation Tip
-Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
-:::
+> [!INFO] **Implementation Tip**
+> Ensure the K1 validator address is correctly set and immutable to maintain the integrity of the validation process.
 
 <a name='AccountFactory'/>
 
@@ -141,6 +138,5 @@ Ensure the K1 validator address is correctly set and immutable to maintain the i
   <img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
 </p>
 
-:::tip Best Practice
-Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
-:::
+> [!TIP] **Best Practice**
+> Regularly audit the initialization data and deployment process to ensure compliance with security standards and best practices.
