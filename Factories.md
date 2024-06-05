@@ -28,7 +28,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 **BiconomyMetaFactory** manages the deployment of Nexus accounts using approved factories. It ensures only whitelisted factories can be used, preventing unauthorized deployments and enhancing security.
 
 <p align="center">
-  <img src="images/BiconomyMetaFactory.jpeg" alt="BiconomyMetaFactory" width="50%">
+  <img src="images/BiconomyMetaFactory.jpeg" alt="BiconomyMetaFactory" width="20%">
 </p>
 
 ### Purpose:
@@ -44,7 +44,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 6. Return Created Account Address
 
 <p align="center">
-  <img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="50%">
+  <img src="images/BiconomyMetaFactory-Flow.png" alt="BiconomyMetaFactory Flow" width="40%">
 </p>
 
 > [!TIP]
@@ -57,7 +57,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 **ModuleWhitelistFactory** ensures that only whitelisted modules are used during the Nexus account creation. This factory provides an additional layer of security by validating the modules before deployment.
 
 <p align="center">
-  <img src="images/BiconomyModuleWhitelistFactory.jpeg" alt="ModuleWhitelistFactory" width="50%">
+  <img src="images/BiconomyModuleWhitelistFactory.jpeg" alt="ModuleWhitelistFactory" width="20%">
 </p>
 
 ### Purpose:
@@ -75,7 +75,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 8. Return Created Account Address
 
 <p align="center">
-  <img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="50%">
+  <img src="images/ModulewhitelistFactory.png" alt="ModuleWhitelistFactory Flow" width="40%">
 </p>
 
 > [!WARNING]
@@ -88,7 +88,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 **K1ValidatorFactory** is designed for creating Nexus accounts with K1 validators, ensuring that each account is associated with a validated owner and follows secure initialization procedures.
 
 <p align="center">
-  <img src="images/K1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="50%">
+  <img src="images/K1ValidatorFactory.jpeg" alt="K1ValidatorFactory" width="20%">
 </p>
 
 ### Purpose:
@@ -105,7 +105,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 7. Return Created Account Address
 
 <p align="center">
-  <img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="50%">
+  <img src="images/K1ValidatorFactory-flow.png" alt="K1ValidatorFactory Flow" width="40%">
 </p>
 
 > [!INFO]
@@ -118,7 +118,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 **NexusAccountFactory** handles the general creation of Nexus smart accounts using a deterministic deployment pattern, ensuring consistency and predictability.
 
 <p align="center">
-  <img src="images/NexusAccountFactory.jpeg" alt="NexusAccountFactory" width="50%">
+  <img src="images/NexusAccountFactory.jpeg" alt="NexusAccountFactory" width="20%">
 </p>
 
 ### Purpose:
@@ -135,7 +135,7 @@ Factories in the Nexus framework are specialized contracts that manage the creat
 7. Return Created Account Address
 
 <p align="center">
-  <img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="50%">
+  <img src="images/NexusAccountFactory.png" alt="NexusAccountFactory Flow" width="40%">
 </p>
 
 > [!TIP]

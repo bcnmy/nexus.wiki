@@ -1,4 +1,4 @@
-![Nexus-logo](https://github.com/bcnmy/nexus/assets/22845388/fd6c8018-7c35-4c88-8dc1-1df4a0d067f5)
+![Nexus-logo](images/Nexus%20Banner.png)
 
 - [What Is Nexus?](#what-is-nexus)
 - [Purpose of Nexus](#purpose-of-nexus)
