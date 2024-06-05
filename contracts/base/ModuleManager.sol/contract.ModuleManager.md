@@ -1,17 +1,4 @@
 # ModuleManager
-[Git Source](https://github.com/bcnmy/erc7579-modular-smart-account/blob/30ec58b1fc297ae7b135dc1da4a241df49d466b4/contracts/base/ModuleManager.sol)
-
-**Inherits:**
-[Storage](/contracts/base/Storage.sol/contract.Storage.md), Receiver, [IModuleManagerEventsAndErrors](/contracts/interfaces/base/IModuleManagerEventsAndErrors.sol/interface.IModuleManagerEventsAndErrors.md)
-
-**Authors:**
-@livingrockrises | Biconomy | chirag@biconomy.io, @aboudjem | Biconomy | adam.boudjemaa@biconomy.io, @filmakarov | Biconomy | filipp.makarov@biconomy.io, @zeroknots | Rhinestone.wtf | zeroknots.eth
-Special thanks to the Solady team for foundational contributions: https://github.com/Vectorized/solady
-
-Manages Validator, Executor, Hook, and Fallback modules within the Nexus suite, supporting
-
-*Implements SentinelList for managing modules via a linked list structure, adhering to ERC-7579.*
-
 
 ## Functions
 ### onlyExecutorModule
@@ -432,5 +419,32 @@ function _paginate(
 |----|----|-----------|
 |`array`|`address[]`|The array of addresses in the list.|
 |`nextCursor`|`address`|The cursor for the next page of entries.|
+
+
+# Storage
+
+## State Variables
+### _STORAGE_LOCATION
+
+```solidity
+bytes32 private constant _STORAGE_LOCATION = 0x00000000000000000000000000000006e7cbd8cb82505941fba30d1eb5b82f00;
+```
+
+
+## Functions
+### _getAccountStorage
+
+*Utilizes ERC-7201's namespaced storage pattern for isolated storage access. This method computes
+the storage slot based on a predetermined location, ensuring collision-resistant storage for contract states.*
+
+
+```solidity
+function _getAccountStorage() internal pure returns (AccountStorage storage $);
+```
+**Returns**
+
+|Name|Type|Description|
+|----|----|-----------|
+|`$`|`AccountStorage`|The proxy to the `AccountStorage` struct, providing a reference to the namespaced storage slot.|
 
 
