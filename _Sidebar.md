@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Access Control](Access-Control)
 * [Execution Framework](Execution-Framework)
-* [FAQ: General](FAQ-General)
+* [FAQ](FAQ)
 * [Factories](Factories)
 * [Libraries](Libraries)
 * [Migration Guide](Migration-Guide)
