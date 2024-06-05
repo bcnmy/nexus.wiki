@@ -6,10 +6,14 @@
 The name "Nexus" is inspired by the concept of a central connection point or hub. In the context of smart contracts, Nexus acts as a central platform that integrates various functionalities, providing a modular and flexible architecture for building and managing smart accounts.
 
 ### How is Nexus used in real-world applications?
-Nexus is designed to facilitate advanced smart contract interactions by providing a modular framework that supports various use cases. It is used in decentralized finance (DeFi), non-fungible tokens (NFTs), supply chain management, and other blockchain-based applications where secure and efficient smart contract execution is crucial.
+Nexus is a powerful tool for improving user experience (UX) and user interface (UI) in various blockchain applications. It's especially useful in areas like GameFi and decentralized exchanges (DEXs), where smooth and uninterrupted interactions are crucial.
+
+For example, imagine playing a blockchain-based game without annoying pop-ups asking for transaction approvals. Nexus makes this possible by allowing seamless transactions, so your gameplay isn’t interrupted.
+
+In decentralized exchanges like Perp DEX, Nexus lets you open a trading session for a specific time. During this session, you can trade freely without needing to approve each transaction. This makes trading faster and more user-friendly.
 
 ### Can I migrate my existing smart contract to Nexus?
-Yes, you can migrate your existing upgradable smart contract to Nexus. The process involves calling the `upgradeToAndCall` function with the new Nexus implementation address and any required initialization data. Detailed steps for the migration process can be found in the Nexus Migration Guide.
+Yes, you can migrate your existing upgradable smart contract to Nexus. The process involves calling the `upgradeToAndCall` function with the new Nexus implementation address and any required initialization data. Detailed steps for the migration process can be found in the Nexus [Migration Guide](https://github.com/bcnmy/nexus/wiki/Migration-Guide).
 
 > [!IMPORTANT]
 > When upgrading from a non-ERC7579 compatible smart account, you will lose access to the modules already installed. You will need to install them manually or through the migration process when calling the `upgradeToAndCall` function.
@@ -53,5 +57,3 @@ Nexus supports multiple execution modes to provide flexibility in how transactio
 
 > [!NOTE]
 > The `executeFromExecutor` function is specifically designed for executor modules, allowing them to handle both single and batch transactions with default or try/catch execution modes.
-
-For more detailed information on executing and managing transactions in Nexus, refer to the [Nexus GitHub repository](https://github.com/bcnmy/nexus).
