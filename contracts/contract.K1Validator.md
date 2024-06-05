@@ -1,22 +1,9 @@
 # K1Validator
-[Git Source](https://github.com/bcnmy/erc7579-modular-smart-account/blob/30ec58b1fc297ae7b135dc1da4a241df49d466b4/contracts/modules/validators/K1Validator.sol)
 
 **Inherits:**
 [IValidator](/contracts/interfaces/modules/IValidator.sol/interface.IValidator.md)
 
-**Authors:**
-@livingrockrises | Biconomy | chirag@biconomy.io, @aboudjem | Biconomy | adam.boudjemaa@biconomy.io, @filmakarov | Biconomy | filipp.makarov@biconomy.io, @zeroknots | Rhinestone.wtf | zeroknots.eth
-Special thanks to the Solady team for foundational contributions: https://github.com/Vectorized/solady
-
-This contract is a simple validator for testing purposes, verifying user operation signatures against registered owners.
-
 Validates user operation signatures for smart accounts.
-
-*It validates signatures using the SignatureCheckerLib, and should not be used in production environments.
-This contract exemplifies a module that checks if the user operation signature is valid according to ERC-1271 standards.
-For production-ready modules, please refer to the Biconomy Modules repository.*
-
-*This is a simple validator using SignatureCheckerLib for testing purposes. Not for production use.*
 
 
 ## State Variables

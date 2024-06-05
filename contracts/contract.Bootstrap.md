@@ -1,6 +1,4 @@
 # Bootstrap
-[Git Source](https://github.com/bcnmy/erc7579-modular-smart-account/blob/30ec58b1fc297ae7b135dc1da4a241df49d466b4/contracts/utils/Bootstrap.sol)
-
 **Inherits:**
 [ModuleManager](/contracts/base/ModuleManager.sol/contract.ModuleManager.md)
 
@@ -144,4 +142,16 @@ function getInitNexusWithSingleValidatorCalldata(BootstrapConfig calldata valida
 |----|----|-----------|
 |`init`|`bytes`|The prepared calldata for initNexusWithSingleValidator.|
 
+
+# BootstrapConfig
+
+Provides configuration and initialization for Nexus smart accounts.
+
+
+```solidity
+struct BootstrapConfig {
+    address module;
+    bytes data;
+}
+```
 
