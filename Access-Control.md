@@ -2,7 +2,6 @@
 
 ### Table of Contents
 - [Nexus - Access Control Documentation](#nexus---access-control-documentation)
-    - [Table of Contents](#table-of-contents)
     - [**1. Introduction**](#1-introduction)
     - [**2. Deployment Strategy**](#2-deployment-strategy)
     - [**3. Access Control Mechanisms**](#3-access-control-mechanisms)
