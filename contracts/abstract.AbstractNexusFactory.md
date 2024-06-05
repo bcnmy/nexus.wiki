@@ -1,11 +1,12 @@
-```markdown
 # Nexus Smart Account Documentation
 
 ## Table of Contents
 
+- [Nexus Smart Account Documentation](#nexus-smart-account-documentation)
+  - [Table of Contents](#table-of-contents)
 - [AbstractNexusFactory](#abstractnexusfactory)
   - [State Variables](#state-variables)
-    - [ACCOUNT_IMPLEMENTATION](#account_implementation)
+    - [ACCOUNT\_IMPLEMENTATION](#account_implementation)
   - [Functions](#functions)
     - [constructor](#constructor)
     - [createAccount](#createaccount)
@@ -26,8 +27,8 @@
     - [CallToDeployWithFactoryFailed](#calltodeploywithfactoryfailed)
 - [K1ValidatorFactory](#k1validatorfactory)
   - [State Variables](#state-variables-2)
-    - [ACCOUNT_IMPLEMENTATION](#account_implementation-1)
-    - [K1_VALIDATOR](#k1_validator)
+    - [ACCOUNT\_IMPLEMENTATION](#account_implementation-1)
+    - [K1\_VALIDATOR](#k1_validator)
     - [BOOTSTRAPPER](#bootstrapper)
   - [Functions](#functions-2)
     - [constructor](#constructor-2)
