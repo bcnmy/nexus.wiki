@@ -1,4 +1,6 @@
-![Nexus-logo](images/Nexus%20Banner.png)
+<p align="center">
+  <img src="images/Nexus%20Banner.png" alt="Biconomy Nexus Banner" width=100%">
+</p>
 
 - [What Is Nexus?](#what-is-nexus)
 - [Purpose of Nexus](#purpose-of-nexus)
@@ -45,7 +47,7 @@ Nexus operates on several core principles:
 
 - **Modular Architecture**: Allows easy integration and modification of features.
 - **Account Abstraction**: Utilizes [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) for simplified user interactions through smart contracts.
-- **Standards Compliance**: Adheres to standards like ERC-7579 and [ERC-7201](https://eips.ethereum.org/EIPS/eip-7201) for compatibility.
+- **Standards Compliance**: Adheres to standards like [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579) and [ERC-7201](https://eips.ethereum.org/EIPS/eip-7201).
 - **Smart Contracts and Solidity**: Developed using Solidity for robust and secure operations.
 
 <a name="how"></a>
