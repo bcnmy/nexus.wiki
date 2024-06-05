@@ -80,7 +80,7 @@ This document provides a detailed overview of the internal and external librarie
 
 #### **OpenZeppelin Contracts**
 
-**Usage in Nexus Protocol**: We use OpenZeppelin Contracts for implementing standard contract functionalities such as ERC20 and ERC721 tokens, access control, and security mechanisms.
+**Usage in Nexus Protocol**: We use OpenZeppelin Contracts for testing and creating mocks.
 
 **Advantages**:
 - **Security**: Extensively audited and widely trusted in the Ethereum community.
@@ -94,23 +94,6 @@ This document provides a detailed overview of the internal and external librarie
 
 > [!IMPORTANT]
 > Using OpenZeppelin ensures that our contracts adhere to the highest security standards.
-
-#### **Foundry (Forge Std)**
-
-**Usage in Nexus Protocol**: Foundry is employed for testing smart contracts due to its speed and robust features for fuzz testing and unit testing.
-
-**Advantages**:
-- **Speed**: Enables rapid execution of tests.
-- **Comprehensive Testing**: Supports various testing methodologies, ensuring contract reliability.
-
-**Security**: Ensures robust smart contract behavior through advanced testing capabilities.
-
-**Links**:
-- [Foundry GitHub](https://github.com/foundry-rs/foundry)
-- [Foundry Documentation](https://book.getfoundry.sh/)
-
-> [!TIP]
-> Foundry's comprehensive testing framework helps us maintain high code quality and security.
 
 #### **ModuleKit**
 
@@ -176,6 +159,23 @@ This document provides a detailed overview of the internal and external librarie
 > [!NOTE]
 > SentinelList ensures efficient and secure management of list data in our contracts.
 
+#### **Foundry (Forge Std)**
+
+**Usage in Nexus Protocol**: Foundry is employed for testing smart contracts due to its speed and robust features for fuzz testing and unit testing.
+
+**Advantages**:
+- **Speed**: Enables rapid execution of tests.
+- **Comprehensive Testing**: Supports various testing methodologies, ensuring contract reliability.
+
+**Security**: Ensures robust smart contract behavior through advanced testing capabilities.
+
+**Links**:
+- [Foundry GitHub](https://github.com/foundry-rs/foundry)
+- [Foundry Documentation](https://book.getfoundry.sh/)
+
+> [!TIP]
+> Foundry's comprehensive testing framework helps us maintain high code quality and security.
+
 #### **DS-Test**
 
 **Usage in Nexus Protocol**: A minimalistic testing framework used for its simplicity and effectiveness in testing Solidity contracts.
@@ -191,7 +191,3 @@ This document provides a detailed overview of the internal and external librarie
 
 > [!TIP]
 > DS-Test's simplicity makes it a valuable tool for testing Solidity contracts efficiently.
-
----
-
-By using these libraries, Nexus Protocol ensures a high level of security, efficiency, and modularity. The libraries are selected based on their robustness, community trust, and alignment with industry best practices. For more information on each library, refer to their respective documentation and repositories.
