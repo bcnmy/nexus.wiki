@@ -1,6 +1,9 @@
-## Contents
+# Contents
 
-- [Contents](#contents)
+- [Branching Tree Testing (BTT)](#branching-tree-testing-btt)
+  - [Benefits of BTT](#benefits-of-btt)
+  - [Implementing BTT](#implementing-btt)
+  - [Further Reading](#further-reading)
 - [Foundry Testing](#foundry-testing)
   - [Test Structure](#test-structure)
   - [Test Metrics](#test-metrics)
@@ -19,6 +22,32 @@
   - [Custom Scripts for Coverage and Gas Reporting](#custom-scripts-for-coverage-and-gas-reporting)
   - [Summary of Testing Efforts](#summary-of-testing-efforts)
   - [Conclusion](#conclusion)
+
+<a name="btt"></a>
+
+## Branching Tree Testing (BTT)
+
+Branching Tree Testing (BTT) is a method that enhances the readability and maintainability of a test suite by organizing tests in a hierarchical structure that mirrors the logical flow of the application. This approach simplifies navigation and understanding, making it accessible to all team members, including non-technical ones.
+
+### Benefits of BTT
+
+- **Improved Readability**: A hierarchical structure that clearly shows the relationship between test cases and functionalities.
+- **Ease of Maintenance**: You can easily track and update changes within the corresponding branch of the test tree.
+- **Enhanced Collaboration**: Facilitates collaboration by providing a clear and organized view of the test scenarios accessible even to non-technical team members.
+
+### Implementing BTT
+
+1. **Define the Tree Structure**: Break down the application into logical components and define a tree structure representing these components and their relationships.
+2. **Organize Tests Hierarchically**: Place each test case within the appropriate branch, reflecting the application's logical flow.
+3. **Use Clear and Descriptive Names**: Name each branch and test case descriptively to convey their purpose clearly.
+4. **Regularly Review and Update**: Continuously review and update the test tree to align with the application's evolving structure and requirements.
+
+### Further Reading
+
+For practical examples and a detailed exploration of Branching Tree Testing, refer to the following resources:
+
+- [BTT Examples on GitHub](https://github.com/PaulRBerg/btt-examples)
+- [ETHCC 2023 Presentation by PaulRBerg](https://prberg.com/presentations/ethcc-2023/)
 
 <a name="foundry"></a>
 
