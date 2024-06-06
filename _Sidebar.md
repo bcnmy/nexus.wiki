@@ -1,6 +1,5 @@
 * [Home](Home)
 * [Nexus Architecture](Nexus-Architecture)
-* [Project Configuration](Project-Configuration)
 * [Access Control](Access-Control)
 * [Execution Framework](Execution-Framework)
 * [Factories](Factories)
