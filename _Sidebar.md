@@ -1,17 +1,16 @@
 * [Home](Home)
+* [Nexus Architecture](Nexus-Architecture)
+* [Project Configuration](Project-Configuration)
 * [Access Control](Access-Control)
 * [Execution Framework](Execution-Framework)
-* [FAQ](FAQ)
 * [Factories](Factories)
 * [Libraries](Libraries)
 * [Migration Guide](Migration-Guide)
-* [Nexus Architecture](Nexus-Architecture)
-* [Project Configuration](Project-Configuration)
-* [Security Considerations](Security-Considerations)
-* [Security Practices](Security-Practices)
-* [Team](Team)
 * [Testing Documentation](Testing-Documentation)
-
+* [Security Considerations](Security-Considerations)
+* [Configuration and Security](Configuration-Security)
+* [FAQ](FAQ)
+* [Team](Team)
 * <details>
   <summary>Contracts</summary>
   <ul>
