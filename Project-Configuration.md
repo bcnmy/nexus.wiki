@@ -4,8 +4,10 @@ This document outlines the key configuration settings for the Nexus project, foc
 
 ## Contents
 
-1. <a href="#CompilerOptimization">Compiler and Optimization Settings</a>
-2. <a href="#Optimization">Optimization</a>
+- [Project Configuration](#project-configuration)
+  - [Contents](#contents)
+    - [**Compiler and Optimization Settings**](#compiler-and-optimization-settings)
+    - [**Optimization**](#optimization)
 
 <a name="CompilerOptimization"/>
 
@@ -15,12 +17,12 @@ This document outlines the key configuration settings for the Nexus project, foc
 - **EVM Version**: The Ethereum Virtual Machine (EVM) version is set to **`paris`**. This EVM version includes features and optimizations compatible with the Solidity compiler version in use.
 - **Intermediate Representation (IR)**: The **`via-ir`** option is enabled. This setting uses the Intermediate Representation (IR) pipeline, which provides advanced optimizations and improved debugging capabilities.
 
-    :::info Advantages of `via-ir`
-    - Optimized bytecode, leading to more efficient contracts.
-    - Enhanced debugging capabilities for easier identification of issues.
-    - Better security through improved analysis during compilation.
-    - Future-proofing with easier integration of future compiler features.
-    :::
+> [!TIP]
+> **Advantages of `via-ir`:**
+> - Optimized bytecode, leading to more efficient contracts.
+> - Enhanced debugging capabilities for easier identification of issues.
+> - Better security through improved analysis during compilation.
+> - Future-proofing with easier integration of future compiler features.
 
 <a name="Optimization"/>
 
