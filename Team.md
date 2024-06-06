@@ -2,12 +2,9 @@
 
 ### Overview
 
-Our development team consists of highly skilled professionals who have made significant contributions to the blockchain and DeFi space. If you have any questions or need to contact our team, please find their details below:
-
 ---
 
-#### Adam Boudjemaa
-Adam architected and developed the Nexus Smart Account, emphasizing best practices, security, and gas optimization. He has made substantial contributions to various ERC standards.
+#### Adam
 
 **Telegram:** [@adamboudj](https://t.me/adamboudj)  
 **Twitter:** [@adamboudj](https://twitter.com/adamboudj)  
@@ -16,8 +13,7 @@ Adam architected and developed the Nexus Smart Account, emphasizing best practic
 
 ---
 
-#### Chirag Titiya
-Chirag played a crucial role in developing the Nexus Smart Account, focusing on robust architecture and seamless integration with ERC-4337 and ERC-7579 standards.
+#### Chirag
 
 **Telegram:** [@livingrock7](https://t.me/livingrock7)  
 **Twitter:** [@0xlivingrock](https://twitter.com/0xlivingrock)  
@@ -26,8 +22,7 @@ Chirag played a crucial role in developing the Nexus Smart Account, focusing on 
 
 ---
 
-#### Filipp Makarov
-Filipp is a key contributor to the ERC-7579 standard and an essential part of the Nexus Smart Account development team.
+#### Filipp
 
 **Telegram:** [@filmakarov](https://t.me/filmakarov)  
 **Twitter:** [@filmakarov](https://twitter.com/filmakarov)  
