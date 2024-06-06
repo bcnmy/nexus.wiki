@@ -12,6 +12,10 @@ For example, imagine playing a blockchain-based game without annoying pop-ups as
 
 In decentralized exchanges like Perp DEX, Nexus lets you open a trading session for a specific time. During this session, you can trade freely without needing to approve each transaction. This makes trading faster and more user-friendly.
 
+<p align="center">
+  <img src="images/partners.png" alt="BiconomyPartners" width=100%">
+</p>
+
 ### Can I migrate my existing smart contract to Nexus?
 Yes, you can migrate your existing upgradable smart contract to Nexus. The process involves calling the `upgradeToAndCall` function with the new Nexus implementation address and any required initialization data. Detailed steps for the migration process can be found in the Nexus [Migration Guide](https://github.com/bcnmy/nexus/wiki/Migration-Guide).
 
