@@ -3,12 +3,12 @@
 * [Access Control](Access-Control)
 * [Execution Framework](Execution-Framework)
 * [Factories](Factories)
-* [Libraries](Libraries)
 * [Migration Guide](Migration-Guide)
 * [Testing Documentation](Testing-Documentation)
-* [Security Considerations](Security-Considerations)
 * [Configuration and Security](Configuration-Security)
+* [Libraries](Libraries)
 * [FAQ](FAQ)
+* [Security Considerations](Security-Considerations)
 * [Team](Team)
 * <details>
   <summary>Contracts</summary>
