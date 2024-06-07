@@ -13,7 +13,7 @@
 * <details>
   <summary>Contracts</summary>
   <ul>
-    <li><a href="contracts/Nexus.sol/Nexus">Nexus</a></li>
+    <li><a href="contracts/Nexus">Nexus</a></li>
     <hr>
     <li>Base</li>
     <ul>
