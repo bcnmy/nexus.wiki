@@ -8,6 +8,7 @@
 * [Configuration and Security](Configuration-Security)
 * [Libraries](Libraries)
 * [FAQ](FAQ)
+* [Biconomy Solidity Style Guide](https://github.com/bcnmy/biconomy-solidity-style-guide/wiki)
 * [Security Considerations](Security-Considerations)
 * [Team](Team)
 * <details>
