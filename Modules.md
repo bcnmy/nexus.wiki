@@ -35,12 +35,18 @@ Modules are used according to their types.
 Validators validate userOperations. The validators address should be encoded into the `userOp.nonce` field. Nexus decodes this address and forwards the validation flow to the appropriate validator.
 ### Usage of executors
 Executors can be called directly or via Nexus.execute. The most important ability of executors is to perform actions on behalf of Nexus they are installed on by calling ERC-7579' `executeFromExecutor` method. For example, Executors can implement some complex logic of conditionally batching actions together.
-###Usage of fallback handlers
+### Usage of fallback handlers
 Sometimes, developers may want to add native functions to Nexus. To avoid dealing with upgrades, a Fallback can be installed on Nexus, and Nexus will forward the calls to non-existent methods to such modules that implement them.
-###Usage of hooks
+### Usage of hooks
 Hooks are used to actually 'hook' executions. For example they can store (ideally, temporarily) some data that reflect the state before the execution, and then compare it to what the state is after the execution. Hooks are the most convenient way to implement spending limits for Nexus for example.
 
 ## Querying installed modules
-
+There are two methods of querying this.
+One can check if a given module is installed as a given type on a given Nexus, by calling `Nexus.isModuleInstalled` method.
+If one just needs to learn what modules are installed, there are dedicated methods for it:
+- getValidatorsPaginated for validators
+- getExecutorsPaginated for executors
+- getActiveHook for the hook. As you may see, only one hook can be enabled at a given time (this can be a hook multiplexer though).
+- getFallbackHandlerBySelector to check where the implementation for a method with given selector lives
 
 ## Uninstalling the module
