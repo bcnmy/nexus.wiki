@@ -2,6 +2,7 @@
 * [Nexus Architecture](Nexus-Architecture)
 * [Access Control](Access-Control)
 * [Execution Framework](Execution-Framework)
+* [Modules](Modules)
 * [Factories](Factories)
 * [Migration Guide](Migration-Guide)
 * [Testing Documentation](Testing-Documentation)
