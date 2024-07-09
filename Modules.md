@@ -15,12 +15,13 @@ Another important parameter that has to be provided at module installation is th
 
 ### Module Type Id
 It is an incremental identifier, which must be used by accounts, modules and other entities to identify the module type.
-Validator modules have type id: 1
-Executors have type id: 2
-Fallback Handlers have type id: 3
-and Hooks have type id: 4
+Validator modules have `type id: 1`
+Executors have `type id: 2`
+Fallback Handlers have `type id: 3`
+and Hooks have `type id: 4`
 Every module self-reports its type via `isModuleType(uint256 moduleTypeId)` method.
 Module can implements several types, i.e. be a validator and an executor at the same time.
+There is `Module type id: 0 ` which means the Multitype installation. It allows installing the module as several types in course of the same `installModule` call.
 
 ### Module enable mode
 There is another way to install the module.
@@ -29,7 +30,17 @@ Enable Mode allows to enable the module in the beginning of the validation phase
 Any module type can be installed via Module Enable Mode, however we believe it makes most sense for validators and hooks.
 
 ## Usage of Modules
+Modules are used according to their types.
+### Usage of validators 
+Validators validate userOperations. The validators address should be encoded into the `userOp.nonce` field. Nexus decodes this address and forwards the validation flow to the appropriate validator.
+### Usage of executors
+Executors can be called directly or via Nexus.execute. The most important ability of executors is to perform actions on behalf of Nexus they are installed on by calling ERC-7579' `executeFromExecutor` method. For example, Executors can implement some complex logic of conditionally batching actions together.
+###Usage of fallback handlers
+Sometimes, developers may want to add native functions to Nexus. To avoid dealing with upgrades, a Fallback can be installed on Nexus, and Nexus will forward the calls to non-existent methods to such modules that implement them.
+###Usage of hooks
+Hooks are used to actually 'hook' executions. For example they can store (ideally, temporarily) some data that reflect the state before the execution, and then compare it to what the state is after the execution. Hooks are the most convenient way to implement spending limits for Nexus for example.
 
 ## Querying installed modules
+
 
 ## Uninstalling the module
