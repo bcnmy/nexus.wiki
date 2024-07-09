@@ -4,7 +4,7 @@ The Nexus Smart Account architecture is designed to provide a robust, modular, a
 
 ## Overview
 
-Nexus Smart Accounts are compliant with ERC-7579 and ERC-4337 standards, allowing for modularity and extensibility. The architecture is composed of several key contracts, interfaces, and libraries, each serving a specific purpose. The following diagrams illustrate the overall flow and structure of the Nexus Smart Account system.
+Nexus Smart Accounts are compliant with [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579) and [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) standards, allowing for modularity and extensibility. The architecture is composed of several key contracts, interfaces, and libraries, each serving a specific purpose. The following diagrams illustrate the overall flow and structure of the Nexus Smart Account system.
 
 ### Architectural Diagrams
 
