@@ -15,10 +15,10 @@ Another important parameter that has to be provided at module installation is th
 
 ### Module Type Id
 It is an incremental identifier, which must be used by accounts, modules and other entities to identify the module type.
-Validator modules have `type id: 1`
-Executors have `type id: 2`
-Fallback Handlers have `type id: 3`
-and Hooks have `type id: 4`
+- Validator modules have `type id: 1`
+- Executors have `type id: 2`
+- Fallback Handlers have `type id: 3`
+- and Hooks have `type id: 4`
 Every module self-reports its type via `isModuleType(uint256 moduleTypeId)` method.
 Module can implements several types, i.e. be a validator and an executor at the same time.
 There is `Module type id: 0 ` which means the Multitype installation. It allows installing the module as several types in course of the same `installModule` call.
