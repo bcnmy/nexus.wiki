@@ -50,3 +50,4 @@ If one just needs to learn what modules are installed, there are dedicated metho
 - getFallbackHandlerBySelector to check where the implementation for a method with given selector lives
 
 ## Uninstalling the module
+When uninstalling the module it is very important to provide the appropriate data that will deinitialize the module (by clearing its state or in any other way). Leaving module initialized (configured for a given Smart Account) after its uninstallation may lead to unexpected behaviours when the module will be installed on the same Smart Account next time.
