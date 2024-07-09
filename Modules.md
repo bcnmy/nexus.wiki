@@ -21,6 +21,7 @@ It is an incremental identifier, which must be used by accounts, modules and oth
 - and Hooks have `type id: 4`
 Every module self-reports its type via `isModuleType(uint256 moduleTypeId)` method.
 Module can implements several types, i.e. be a validator and an executor at the same time.
+
 There is `Module type id: 0 ` which means the Multitype installation. It allows installing the module as several types in course of the same `installModule` call.
 
 ### Module enable mode
