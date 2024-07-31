@@ -29,6 +29,8 @@ The Nexus Smart Account utilizes several modifiers to restrict access to its fun
 - **`onlyEntryPointOrSelf`**: Restricts function access to the **EntryPoint** or the **smart account** itself, preventing unauthorized calls.
 - **`onlyEntryPoint`**: Limits function access exclusively to the **EntryPoint**, ensuring only the designated entry point can perform specific operations.
 - **`onlyExecutorModule`**: Ensures that only registered executor modules can call certain functions, providing an additional layer of security for transaction execution.
+- **`onlyAuthorized`**: Ensures that only authorized entities, such as the EntryPoint, the smart account itself, or registered executor modules, can call certain functions, providing an additional layer of security for transaction execution and module interactions.
+
 
 Modules are added by calling the `installModule` function, specifying the module type. This process includes checks to prevent the installation of duplicate or incompatible modules, ensuring that only valid and necessary modules are integrated into the smart account.
 
