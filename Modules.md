@@ -51,6 +51,31 @@ So, it is an EIP-712 hash, based on:
 - `userOpHash`: introduces all uniqueness provided by the fields of the UserOperation, such as nonce, and others
 - `keccak256(initData)`: Data used to init the module that is about to be installed
 
+The data `(ModuleType moduleType, bytes moduleInitData, bytes enableModeSignature, bytes userOpSignature)`, that is required to activate the enable mode, is provided in the `userOp.signature` field.
+The encoding must follow a specially packed encoding as follows:
+
+First 20 bytes: Address of a module that is about to be installed
+Next 32 bytes: ModuleType moduleType as a uint256.
+Next 4 bytes: Length of moduleInitData
+Next <length-of-moduleInitData> bytes: moduleInitData
+Next 4 bytes: Length of enableModeSignature
+Next <length-of-enableModeSignature> bytes: enableModeSignature
+Rest of the bytes: userOpSignature.
+
+In Solidity, it would be encoded as follows:
+
+bytes memory extendedUserOpSignature = abi.encodePacked(
+    module,
+    uint256(moduleType),
+    bytes4(uint32(moduleInitData.length)),
+    moduleInitData,
+    bytes4(uint32(enableModeSignature.length)),
+    enableModeSignature,
+    userOpSignature
+);
+
+The `parseEnableModeData` method is used to decode this data out of a signature.
+
 ## Usage of Modules
 Modules are used according to their types.
 ### Usage of validators 
