@@ -54,13 +54,13 @@ So, it is an EIP-712 hash, based on:
 The data `(ModuleType moduleType, bytes moduleInitData, bytes enableModeSignature, bytes userOpSignature)`, that is required to activate the enable mode, is provided in the `userOp.signature` field.
 The encoding must follow a specially packed encoding as follows:
 
-First 20 bytes: Address of a module that is about to be installed
-Next 32 bytes: ModuleType moduleType as a uint256.
-Next 4 bytes: Length of moduleInitData
-Next <length-of-moduleInitData> bytes: moduleInitData
-Next 4 bytes: Length of enableModeSignature
-Next <length-of-enableModeSignature> bytes: enableModeSignature
-Rest of the bytes: userOpSignature.
+- First 20 bytes: Address of a module that is about to be installed
+- Next 32 bytes: ModuleType moduleType as a uint256.
+- Next 4 bytes: Length of moduleInitData
+- Next <length-of-moduleInitData> bytes: moduleInitData
+- Next 4 bytes: Length of enableModeSignature
+- Next <length-of-enableModeSignature> bytes: enableModeSignature
+- Rest of the bytes: userOpSignature.
 
 In Solidity, it would be encoded as follows:
 
