@@ -64,6 +64,7 @@ The encoding must follow a specially packed encoding as follows:
 
 In Solidity, it would be encoded as follows:
 
+```
 bytes memory extendedUserOpSignature = abi.encodePacked(
     module,
     uint256(moduleType),
@@ -73,6 +74,7 @@ bytes memory extendedUserOpSignature = abi.encodePacked(
     enableModeSignature,
     userOpSignature
 );
+```
 
 The `parseEnableModeData` method is used to decode this data out of a signature.
 
