@@ -14,57 +14,68 @@ It allows specifying which module to install and accepts data to perform the ini
 Another important parameter that has to be provided at module installation is the `moduleTypeId`.
 
 ### Module Type Id
-It is an incremental identifier, which must be used by accounts, modules and other entities to identify the module type.
+It is an incremental identifier used by accounts, modules, and other entities to identify the module type:
 - Validator modules have `type id: 1`
 - Executors have `type id: 2`
 - Fallback Handlers have `type id: 3`
-- and Hooks have `type id: 4`
-Every module self-reports its type via `isModuleType(uint256 moduleTypeId)` method.
-Module can implements several types, i.e. be a validator and an executor at the same time.
+- Hooks have `type id: 4`
 
-There is `Module type id: 0 ` which means the Multitype installation. It allows installing the module as several types in course of the same `installModule` call.
+There is also `Module type id: 0`, which allows **multi-type** installations. This feature, compatible with **ERC-7739**, enables installing a module as multiple types (e.g., validator and executor) in one operation using the `installModule` interface.
 
-### Module enable mode
-There is another way to install the module.
-Sometimes, there can be a situation, when the user wants to use the modules, which is not enabled yet. In this case, we'd want to avoid sending a separate userOperation that installs the module. If the module we want to install before the usage is executor, this can be simply solved by batching `installModule(executor)` call before the call that goes through this executor. However, that would not work for validators, as the validation phase in 4337 goes before execution, thus the new validator should be enabled _before_ it is used for the validation.
+Every module self-reports its type via the `isModuleType(uint256 moduleTypeId)` method, and a single module can implement multiple types at once.
 
-Enable Mode allows to enable the module at the beginning of the validation phase. To achieve this, a user signs the data object that describes which module is going to be installed and how it should be configured during the installation.
+### Module Enable Mode
+
+In some cases, a user may want to use a module that is not yet installed. To avoid the need for separate `userOperation` transactions to install the module, Nexus offers **Enable Mode**.
+
+For example, if you need to use an executor module, you can batch the `installModule(executor)` call before the operation that uses this executor. However, for validators, since validation occurs before execution in **ERC-4337**, the validator must be installed and enabled before validation starts.
+
+**Enable Mode**, which is compatible with **ERC-7739**, allows a module to be installed during the validation phase, and this is fully supported by Nexus and **Entrypoint v0.7**. Users sign an Enable Mode Data object that specifies which module to install and how it should be configured during the validation.
+
 Any module type can be installed via Module Enable Mode, however, we believe it makes the most sense for validators and hooks.
 
-To install a module via Enable mode, a user with appropriate rights (owner, etc) should sign the Enable Mode Data hash.
-This hash is generated in the following way:
-```
+### Installation via Enable Mode with ERC-7739 Signature Validation
+
+To install a module via **Enable Mode**, a user with appropriate rights (owner, etc.) must sign the **Enable Mode Data Hash**.  
+This hash is generated using **EIP-712** to ensure phishing resistance and security through the following process:
+
+```solidity
 _hashTypedData(
-            keccak256(
-                abi.encode(
-                    MODULE_ENABLE_MODE_TYPE_HASH,
-                    module,
-                    moduleType,
-                    userOpHash,
-                    keccak256(initData)
-                )
-            )
+    keccak256(
+        abi.encode(
+            MODULE_ENABLE_MODE_TYPE_HASH,
+            module,
+            moduleType,
+            userOpHash,
+            keccak256(initData)
+        )
+    )
+)
 ```
-So, it is an EIP-712 hash, based on:
-- `module`: Module address 
-- `moduleType`: so the signature can not be exploited to install the module as a different module type compared to what was expected
-- `userOpHash`: introduces all uniqueness provided by the fields of the UserOperation, such as nonce, and others
-- `keccak256(initData)`: Data used to init the module that is about to be installed
 
-The data `(ModuleType moduleType, bytes moduleInitData, bytes enableModeSignature, bytes userOpSignature)`, that is required to activate the enable mode, is provided in the `userOp.signature` field.
-The encoding must follow a specially packed encoding as follows:
+This process leverages **ERC-7739**, which introduces **Typed Data Signatures** to minimize signature replay attacks across multiple smart accounts. The structure ensures that the signature is tied to a specific `module` and `moduleType` to prevent unintended installations.
 
-- First 20 bytes: Address of a module that is about to be installed
-- Next 32 bytes: ModuleType moduleType as a uint256.
-- Next 4 bytes: Length of moduleInitData
-- Next <length-of-moduleInitData> bytes: moduleInitData
-- Next 4 bytes: Length of enableModeSignature
-- Next <length-of-enableModeSignature> bytes: enableModeSignature
-- Rest of the bytes: userOpSignature.
+The key components of the **EIP-712** hash are:
 
-In Solidity, it would be encoded as follows:
+- `module`: The module's address to be installed.
+- `moduleType`: Prevents the signature from being exploited to install the module under a different type.
+- `userOpHash`: Introduces uniqueness based on fields from the `UserOperation` (e.g., nonce).
+- `keccak256(initData)`: Data used to initialize the module during the installation.
 
-```
+The data `(ModuleType moduleType, bytes moduleInitData, bytes enableModeSignature, bytes userOpSignature)`, required to activate Enable Mode, is embedded in the `userOp.signature` field.  
+The encoding must follow a precise structure:
+
+- **First 20 bytes**: The module's address to be installed.
+- **Next 32 bytes**: `ModuleType` as `uint256`.
+- **Next 4 bytes**: Length of `moduleInitData`.
+- **Next `<length-of-moduleInitData>` bytes**: `moduleInitData`.
+- **Next 4 bytes**: Length of `enableModeSignature`.
+- **Next `<length-of-enableModeSignature>` bytes**: `enableModeSignature`.
+- **Remaining bytes**: `userOpSignature`.
+
+In Solidity, the encoding is handled as follows:
+
+```solidity
 bytes memory extendedUserOpSignature = abi.encodePacked(
     module,
     uint256(moduleType),
@@ -76,7 +87,11 @@ bytes memory extendedUserOpSignature = abi.encodePacked(
 );
 ```
 
-The `parseEnableModeData` method is used to decode this data out of a signature.
+To decode this packed data, the `parseEnableModeData` method is used, enabling the system to extract and verify the signature.
+
+### Enhanced Security with ERC-7739
+
+The **ERC-7739** standard plays a crucial role in securing **Enable Mode** by validating signatures using nested **EIP-712** flows. This prevents signature reuse across multiple accounts and ensures compatibility with wallet clients (e.g., MetaMask). If validation using `TypedDataSign` fails, the system gracefully falls back to **PersonalSign** workflows, ensuring robust protection against phishing and replay attacks.
 
 ## Usage of Modules
 Modules are used according to their types.

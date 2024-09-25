@@ -19,12 +19,12 @@ This document outlines the key configuration settings for the Nexus project and 
 <a name="compiler-and-optimization-settings"></a>
 ## Compiler and Optimization Settings
 
-- **Solidity Compiler Version**: The project uses Solidity version **`0.8.26`**. This specific version is chosen for its stability, latest features, and compatibility with the project's smart contracts.
+- **Solidity Compiler Version**: The project uses Solidity version **`0.8.27`**. This specific version is chosen for its stability, latest features, and compatibility with the project's smart contracts.
 
 > [!NOTE]
-> Solidity 0.8.26 introduces custom error types with the `require` statement, which enhances error handling and debugging. As per the recommendations from the Solidity team, using the latest version ensures the best security, features, and optimization.
+> Solidity 0.8.27 introduces custom error types with the `require` statement, which enhances error handling and debugging. As per the recommendations from the Solidity team, using the latest version ensures the best security, features, and optimization.
 
-- **EVM Version**: The Ethereum Virtual Machine (EVM) version is set to **`paris`**. This EVM version includes features and optimizations compatible with the Solidity compiler version in use.
+- **EVM Version**: The Ethereum Virtual Machine (EVM) version is set to **`cancun`**. This EVM version includes features and optimizations compatible with the Solidity compiler version in use.
 
 - **Intermediate Representation (IR)**: The **`via-ir`** option is enabled. This setting uses the Intermediate Representation (IR) pipeline, which provides advanced optimizations and improved debugging capabilities.
 

@@ -3,29 +3,30 @@
 The Nexus protocol provides a robust framework for executing transactions within smart accounts. This document details the execution process, including security considerations, call types, execution types, execution modes, and the functions involved in handling these executions.
 
 ### Table of Contents
-- [Execution Guide](#execution-guide)
+- [Execution Framework](#execution-framework)
+    - [Table of Contents](#table-of-contents)
   - [Execution Overview](#execution-overview)
-  - [Key Concepts](#key-concepts)
+    - [Key Concepts](#key-concepts)
   - [Call Types (CallType)](#call-types-calltype)
   - [Execution Types (ExecType)](#execution-types-exectype)
   - [Execution Modes (ExecutionMode)](#execution-modes-executionmode)
+    - [Structure of ExecutionMode](#structure-of-executionmode)
   - [Functions for Execution](#functions-for-execution)
     - [`execute`](#execute)
     - [`executeFromExecutor`](#executefromexecutor)
     - [`executeUserOp`](#executeuserop)
   - [Security Considerations](#security-considerations)
-  - [Conclusion](#conclusion)
 
 ## Execution Overview
 
-The Nexus execution framework allows smart accounts to perform transactions in various modes, providing flexibility and security. This capability is essential for adapting to different use cases and ensuring optimal performance.
+The Nexus execution framework is based on ERC-4337 and ERC-7579 standards, allowing smart accounts to execute transactions through various modes. These modes provide flexibility, security, and the ability to tailor the execution flow to different use cases, including batch processing, delegate calls, and more. This capability is essential for adapting to different use cases and ensuring optimal performance.
 
 ### Key Concepts
 
 1. **Call Types (CallType)**:
     - **Single**: Executes a single transaction.
     - **Batch**: Executes multiple transactions in a batch.
-    - **Delegatecall**: Executes a delegatecall (optional and should be implemented with caution).
+    - **Delegatecall**: Executes a delegatecall, allowing the smart account to use another contract's code while maintaining its own context. Nexus supports delegate calls to enable complex interactions, but they should still be implemented with strict security measures to prevent vulnerabilities like code injection.
     - **Static**: Executes a static call.
 
 2. **Execution Types (ExecType)**:
@@ -60,7 +61,7 @@ The execution type specifies how errors are handled during transaction execution
 
 ## Execution Modes (ExecutionMode)
 
-Execution modes combine call types and execution types, providing a flexible and context-specific approach to transaction execution.
+Execution modes combine call types and execution types, providing a flexible and context-specific approach to transaction execution. The modular architecture of Nexus allows vendors to customize execution behaviors, adapting them to specific needs such as resource constraints or specific transaction flows.
 
 ### Structure of ExecutionMode
 
@@ -137,7 +138,7 @@ This function executes a user operation via a call using the contract's context.
 
 ## Security Considerations
 
-- **Access Control**: Ensure that only authorized entities can call execution functions to prevent unauthorized transactions.
+- **Access Control**: Ensure that only authorized entities can call execution functions to prevent unauthorized transactions. The use of multi-signature validation and Typed Data Signature verification adds an extra layer of security, ensuring that only trusted validators can trigger critical operations.
 - **Error Handling**: Proper error handling and logging are essential for diagnosing issues and maintaining system integrity.
 - **Gas Optimization**: Efficient gas usage is crucial for cost-effective operations, especially in batch executions.
 

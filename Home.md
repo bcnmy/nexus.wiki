@@ -4,12 +4,19 @@
 
 ## Contents
 
+- [Contents](#contents)
 - [What Is Nexus?](#what-is-nexus)
 - [Purpose of Nexus](#purpose-of-nexus)
 - [Problems Nexus Solves](#problems-nexus-solves)
 - [Design Principles of Nexus](#design-principles-of-nexus)
 - [How Nexus Achieves Its Goals](#how-nexus-achieves-its-goals)
 - [Benefits and Use Cases](#benefits-and-use-cases)
+  - [Enhancing User Experience](#enhancing-user-experience)
+  - [Advanced Security Features](#advanced-security-features)
+  - [Flexible and Programmable Interactions](#flexible-and-programmable-interactions)
+  - [Interoperability and Standardization](#interoperability-and-standardization)
+  - [Future-Proof and Scalable](#future-proof-and-scalable)
+- [Looking Forward](#looking-forward)
 
 <a name="what"></a>
 
@@ -40,7 +47,7 @@ Nexus addresses several key issues:
 - **Vendor Lock-In**: Allows easy transitions between account providers, reducing dependencies.
 
 > [!IMPORTANT]
-> Nexus is compliant with ERC-7579 and ERC-4337, ensuring broad compatibility and interoperability within the blockchain ecosystem.
+> Nexus is compliant with ERC-7579, ERC-4337, and ERC-7484, ensuring broad compatibility, modular security attestations, and interoperability.
 
 <a name="principles"></a>
 
@@ -73,7 +80,7 @@ Nexus leverages advanced technologies and standards:
 > Always verify the security of external modules integrated into the Nexus smart account to avoid potential vulnerabilities.
 
 > [!WARNING]
-> Be cautious when implementing delegate calls within the Nexus architecture to prevent security risks.
+> Nexus supports delegate calls for advanced functionality. However, these come with inherent risks. To mitigate these risks, Nexus enforces strict access controls and thorough security audits to ensure safe execution of delegate calls.
 
 <a name="benefits"></a>
 

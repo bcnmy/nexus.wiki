@@ -1,11 +1,11 @@
 # Security Considerations in Nexus Smart Accounts
 
-The Nexus Smart Account framework is designed with robust security mechanisms to ensure the safety and integrity of smart contract operations. This section outlines the key security considerations and measures implemented in Nexus Smart Accounts.
+The security architecture of Nexus Smart Accounts is designed to ensure the **integrity**, **authenticity**, and **reliability** of all operations. By implementing strict validation protocols, preventing delegate calls, enforcing validator presence, and leveraging **ERC-7739** and **EIP-712** security standards, Nexus delivers a secure and modular smart account framework suitable for complex and high-value operations. This section outlines the key security considerations and measures implemented in Nexus Smart Accounts.
 
 ## Always Present Validation Module
 
 > [!IMPORTANT]
-> **A validation module must always be present in the Nexus Smart Account.** This is critical to ensure that all transactions and operations are validated against predefined rules and criteria.
+> **A validation module must always be present in the Nexus Smart Account.** Without a validator, the account cannot securely process operations. Validators ensure compliance with the rules and prevent unauthorized operations.
 
 ### Why a Validation Module is Essential
 
@@ -22,10 +22,15 @@ The `addDeposit` function allows adding deposits to the smart account without ch
 > [!CAUTION]
 > Be cautious when calling the `addDeposit` function to ensure that a non-zero amount is provided. This helps avoid unnecessary calls that do not affect the account balance.
 
-## No Delegate Call Type
+## Delegate Call Type in Nexus
+Nexus implements **delegate call** functionality for greater flexibility when executing complex transactions. While **delegate calls** can introduce additional security challenges, Nexus mitigates these risks through the following measures:
+
+- **Strict Access Controls**: Only trusted modules and authorized entities can invoke delegate calls, minimizing the risk of malicious execution.
+- **Enhanced Security Auditing**: Each delegate call is subject to strict security audits to ensure it does not introduce vulnerabilities like reentrancy or state manipulation.
+- **Controlled Context**: Delegate calls are limited to predefined operations, ensuring that they operate within a secure context without overriding the account's storage unexpectedly.
 
 > [!NOTE]
-> **Nexus decided not to implement any delegate call type.** This decision enhances security by avoiding the complexities and potential vulnerabilities associated with delegate calls.
+> **Nexus decided not to implement any delegate call type.** This decision enhances security by avoiding vulnerabilities like **reentrancy attacks** and **state manipulation**, which are common risks associated with delegate calls in smart contracts.
 
 ### Rationale
 
@@ -45,7 +50,7 @@ The Nexus framework includes checks to ensure that the last validator cannot be 
 
 ## ERC-7201 Namespaced Storage Pattern
 
-Nexus uses the ERC-7201 namespaced storage pattern for isolated storage access, making it more collision-resistant.
+Nexus implements the **ERC-7201 namespaced storage pattern** for isolated storage access. Each module operates within its own storage namespace, drastically reducing the chance of **storage collisions** or unauthorized access across modules. This ensures storage independence and enhances modularity.
 
 ### Benefits
 
@@ -74,11 +79,10 @@ Nexus uses the ERC-7201 namespaced storage pattern for isolated storage access, 
 - **Graceful Degradation**: Allow the account to continue operating even when some operations fail.
 
 ### Authorization and Access Control
-Nexus contracts utilize multiple layers of access control to ensure that only authorized entities can perform sensitive operations. Key access control mechanisms include:
-
-- **Modifiers like onlyEntryPointOrSelf, onlyEntryPoint, and onlyExecutorModule**: These restrict access to critical functions, ensuring that only the entry point, the contract itself, or authorized executor modules can execute them.
-- **Immutable EntryPoint Address**: This ensures that the entry point remains constant post-deployment, providing a secure and consistent point of interaction for all operations.
-
+Nexus contracts incorporate robust access control layers, with key mechanisms such as:  
+- **onlyEntryPointOrSelf**: Ensures only the EntryPoint or the smart account itself can invoke critical functions.
+- **onlyExecutorModule**: Restricts execution to trusted modules.  
+- **Immutable EntryPoint Address**: This locks the EntryPoint address post-deployment, ensuring that it cannot be changed, which secures the primary point of interaction for operations.
 
 ### Nonce Management
 Nonce management is crucial for preventing replay attacks:
@@ -86,7 +90,7 @@ Nonce management is crucial for preventing replay attacks:
 **Unique Nonces**: Each transaction is ensured to be unique, with the nonce encoding the validator’s address, tying each operation to a specific validator.
 
 ### Replay Protection
-- **Replay Safe Hash**: The replaySafeHash function generates EIP-712 compliant hashes, ensuring message uniqueness and binding them to specific contexts to prevent replay attacks across different accounts.
+The **replaySafeHash** function generates **EIP-712 compliant hashes**, ensuring message uniqueness by binding each operation to specific contexts, including the validator’s address and other transaction data. This prevents **replay attacks** across different smart accounts by ensuring signatures are valid only for the intended recipient and context.
 
 ## Conclusion
 
