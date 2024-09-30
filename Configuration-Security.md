@@ -102,7 +102,6 @@ Security is paramount in our development process. We employ multiple strategies 
 
 Our code has undergone extensive security audits by leading security firms, including:
 
-- **OpenZeppelin**: Known for their extensive expertise in blockchain security.
 - **Spearbit**: Renowned for their thorough and detailed audit processes.
 - **Cyfrin**: Experts in smart contract security and blockchain solutions.
 
