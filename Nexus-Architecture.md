@@ -8,9 +8,6 @@ Nexus Smart Accounts are compliant with [ERC-7579](https://eips.ethereum.org/EIP
 
 The following diagrams illustrate the overall flow and structure of the Nexus Smart Account.
 
-
-### Architectural Diagrams
-
 ## Core Components
 
 ### Smart Account Factory
