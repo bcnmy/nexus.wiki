@@ -11,18 +11,6 @@ The following diagrams illustrate the overall flow and structure of the Nexus Sm
 
 ### Architectural Diagrams
 
-#### Modular Smart Account Flow
-
-![Modular Smart Account Flow](images/Modular%20Smart%20Account%20-%20Flow.jpeg)
-
-This diagram depicts the overall flow of operations within the Nexus Smart Account system, from the deployment of smart accounts to the execution of transactions. Key components include the Smart Account Factory, EntryPoint, Paymaster, Validation Modules, and Execution Modules.
-
-#### Nexus Architecture
-
-![Nexus Architecture](images/Nexus.jpeg)
-
-This diagram provides a detailed view of the Nexus architecture, highlighting the relationships between various contracts, interfaces, and libraries.
-
 ## Core Components
 
 ### Smart Account Factory
