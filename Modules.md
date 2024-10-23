@@ -1,5 +1,5 @@
 Nexus is following the [ERC-7579](https://eips.ethereum.org/EIPS/eip-7579#modules) specification. ERC-7579 is the standard for minimal _modular_ smart accounts.
-Thus, modules are crucial component that allows to add features and extend the functionality of Nexus.
+Thus, modules are a crucial component that allows to add features and extend the functionality of Nexus.
 
 There are currently 4 module types specified in ERC-7579 and all of them are supported by Nexus:
 - Validators: validate userOperations as per [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337).
@@ -98,7 +98,7 @@ Modules are used according to their types.
 ### Usage of validators 
 Validators validate userOperations. The validator's address should be encoded into the `userOp.nonce` field. Nexus decodes this address and forwards the validation flow to the appropriate validator.
 ### Usage of executors
-Executors can be called directly or via Nexus.execute. The most important ability of executors is to perform actions on behalf of Nexus they are installed on by calling ERC-7579' `executeFromExecutor` method. For example, Executors can implement some complex logic of conditionally batching actions together.
+Executors can be called directly or via Nexus.execute. The most important ability of executors is to perform actions on behalf of Nexus they are installed on by calling ERC-7579 `executeFromExecutor` method. For example, Executors can implement some complex logic of conditionally batching actions together.
 ### Usage of fallback handlers
 Sometimes, developers may want to add native functions to Nexus. To avoid dealing with upgrades, a Fallback can be installed on Nexus, and Nexus will forward the calls to non-existent methods to such modules that implement them.
 ### Usage of hooks
@@ -121,5 +121,6 @@ The `emergencyUninstallHook` function is a safety mechanism designed to remove a
 When called, it first initiates a one-day waiting period. If called again after this period but within three days, it uninstalls the hook. If not completed within three days, the process resets. This function balances the need for quick response to emergencies with safeguards against unauthorized removals. It's particularly useful when a hook module might be compromised or causing issues, allowing for its removal even if normal uninstallation methods are unavailable.
 The function can only be called by the EntryPoint, adding an extra layer of security. It also checks that the hook is actually installed before proceeding with any actions. This emergency uninstall feature provides a crucial failsafe for maintaining the security and functionality of the smart account in extreme situations.
 Resource locking ensures that key modules, such as hooks, cannot be uninstalled without waiting for a pre-defined timelock, safeguarding the account's integrity. Hooks are essential for adding custom behavior, including additional validations, logging, or triggering events based on the transaction flow.
-This function help with resource locking. Resource locking ensures that key modules, such as hooks, cannot be uninstalled without waiting for a pre-defined timelock, safeguarding the account's integrity. Hooks are essential for adding custom behavior, including additional validations, logging, or triggering events based on the transaction flow.
+
+The function `emergencyUninstallHook` is important for resource locking. Resource locking ensures that key modules, such as hooks, cannot be uninstalled without waiting for a pre-defined timelock, safeguarding the account's integrity. Hooks are essential for adding custom behavior, including additional validations, logging, or triggering events based on the transaction flow.
 
