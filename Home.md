@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/Nexus%20Banner.png" alt="Biconomy Nexus Banner" width="100%">
+  <img src="images/Nexus_logo_orange.svg" alt="Biconomy Nexus Banner" width="100%">
 </p>
 
 ## Contents
